@@ -30,7 +30,7 @@ jobs:
         run: shellcheck -x scripts/install.sh scripts/packages_test.sh scripts/release_meta.sh scripts/release_meta_test.sh
 
       - name: Run actionlint
-        uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2.2.0
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2.3.0
 
       - name: Test package resolution
         run: bash scripts/packages_test.sh
